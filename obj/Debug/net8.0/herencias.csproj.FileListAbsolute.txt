@@ -1,0 +1,15 @@
+C:\Users\alexx\Documents\OBJETOS\herencias\bin\Debug\net8.0\herencias.exe
+C:\Users\alexx\Documents\OBJETOS\herencias\bin\Debug\net8.0\herencias.deps.json
+C:\Users\alexx\Documents\OBJETOS\herencias\bin\Debug\net8.0\herencias.runtimeconfig.json
+C:\Users\alexx\Documents\OBJETOS\herencias\bin\Debug\net8.0\herencias.dll
+C:\Users\alexx\Documents\OBJETOS\herencias\bin\Debug\net8.0\herencias.pdb
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.AssemblyInfoInputs.cache
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.AssemblyInfo.cs
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.csproj.CoreCompileInputs.cache
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.sourcelink.json
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.dll
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\refint\herencias.dll
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.pdb
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\herencias.genruntimeconfig.cache
+C:\Users\alexx\Documents\OBJETOS\herencias\obj\Debug\net8.0\ref\herencias.dll
